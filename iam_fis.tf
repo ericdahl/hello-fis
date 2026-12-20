@@ -16,7 +16,7 @@ data "aws_iam_policy_document" "role_assume_fis" {
     condition {
       test     = "ArnLike"
       variable = "aws:SourceArn"
-      values   = ["arn:aws:fis:${data.aws_region.current.name}:${data.aws_caller_identity.current.account_id}:experiment/*"]
+      values   = ["arn:aws:fis:${data.aws_region.current.region}:${data.aws_caller_identity.current.account_id}:experiment/*"]
     }
   }
 }
