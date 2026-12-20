@@ -166,8 +166,8 @@ resource "aws_iam_instance_profile" "ec2" {
 
 data "aws_iam_policy_document" "policy_describe" {
   statement {
-    effect = "Allow"
-    actions = ["ec2:DescribeImages"]
+    effect    = "Allow"
+    actions   = ["ec2:DescribeImages"]
     resources = ["*"]
   }
 }
